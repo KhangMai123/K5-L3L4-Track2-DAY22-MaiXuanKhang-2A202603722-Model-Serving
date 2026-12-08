@@ -1,6 +1,6 @@
 {
- "max_mean_kld": null,
- "min_same_top_pct": null,
- "max_vi_drop_pts": null,
- "why": ""
+  "max_mean_kld": 0.05,
+  "min_same_top_pct": 90,
+  "max_vi_drop_pts": 5,
+  "why": "Ưu tiên độ tin cậy của trợ lý vận hành: giới hạn sai lệch phân phối và thay đổi token có xác suất cao nhất, đồng thời không chấp nhận tụt quá 5 điểm phần trăm (tương đương tối đa một câu sai thêm trên 30 task) so với bản tham chiếu."
 }

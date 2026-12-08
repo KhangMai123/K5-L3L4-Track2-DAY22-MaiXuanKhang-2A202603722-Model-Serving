@@ -1,0 +1,1440 @@
+{
+ "created": "2026-12-08T16:01:22+0700",
+ "engine": "llama.cpp version: 1.1.1-dev (build 12977, commit 1579b0254) built with Clang 22.1.8 for Windows x86_64",
+ "machine": {
+  "os": "Windows 11",
+  "arch": "AMD64",
+  "python": "3.14.7",
+  "chip": "AMD64 Family 25 Model 116 Stepping 1, AuthenticAMD"
+ },
+ "gate_thresholds": {
+  "max_mean_kld": 0.05,
+  "min_same_top_pct": 90,
+  "max_vi_drop_pts": 5,
+  "why": "Ưu tiên độ tin cậy của trợ lý vận hành: giới hạn sai lệch phân phối và thay đổi token có xác suất cao nhất, đồng thời không chấp nhận tụt quá 5 điểm phần trăm (tương đương tối đa một câu sai thêm trên 30 task) so với bản tham chiếu.",
+  "file_edited": "2026-12-08T15:56:56"
+ },
+ "kld_base": "Qwen3-0.6B-BF16.kld",
+ "rows": [
+  {
+   "model": "Qwen3-0.6B-Q4_K_M.gguf",
+   "size_gib": 0.3694605231285095,
+   "pp512_tok_s": 23068.939522,
+   "pp512_std": 1622.321963,
+   "tg128_tok_s": 349.08609,
+   "tg128_std": 3.314716,
+   "tg128_samples": [
+    352.003,
+    349.773,
+    345.482
+   ],
+   "repeats": 3,
+   "model_type": "qwen3 0.6B Q4_K - Medium",
+   "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+   "kld": {
+    "mean_kld": 0.057526,
+    "kld_99": 0.476784,
+    "same_top_pct": 85.441,
+    "ppl_q": 6.132759,
+    "ppl_base": 5.893013,
+    "ppl_ratio": 1.040683,
+    "ctx": 512,
+    "chunks": 8,
+    "log": "results\\logs\\kld-Qwen3-0.6B-Q4_K_M.log"
+   },
+   "vi": {
+    "n": 30,
+    "correct": 16,
+    "score_pct": 53.333333333333336,
+    "items": [
+     {
+      "id": "vi00",
+      "kind": "weight_sum",
+      "ok": false,
+      "answer": "910",
+      "output": "364 + 368 + 178 = 1010 kg.",
+      "error": ""
+     },
+     {
+      "id": "vi01",
+      "kind": "plate",
+      "ok": true,
+      "answer": "51C-205.66",
+      "output": "Biển số: 51C-205.66",
+      "error": ""
+     },
+     {
+      "id": "vi02",
+      "kind": "depot_city",
+      "ok": true,
+      "answer": "Cần Thơ",
+      "output": "Cần Thơ",
+      "error": ""
+     },
+     {
+      "id": "vi03",
+      "kind": "cod_rule",
+      "ok": false,
+      "answer": "không",
+      "output": "có",
+      "error": ""
+     },
+     {
+      "id": "vi04",
+      "kind": "status",
+      "ok": true,
+      "answer": "chờ lấy hàng",
+      "output": "chờ lấy hàng",
+      "error": ""
+     },
+     {
+      "id": "vi05",
+      "kind": "overload",
+      "ok": false,
+      "answer": "có",
+      "output": "Không.",
+      "error": ""
+     },
+     {
+      "id": "vi06",
+      "kind": "count",
+      "ok": true,
+      "answer": "6",
+      "output": "Số đơn chờ xe: 6",
+      "error": ""
+     },
+     {
+      "id": "vi07",
+      "kind": "phone3",
+      "ok": true,
+      "answer": "969",
+      "output": "3 chữ số cuối: 969",
+      "error": ""
+     },
+     {
+      "id": "vi08",
+      "kind": "time_add",
+      "ok": false,
+      "answer": "16:45",
+      "output": "15:15 + 90 phút = 21:00.",
+      "error": ""
+     },
+     {
+      "id": "vi09",
+      "kind": "medical",
+      "ok": true,
+      "answer": "có",
+      "output": "có",
+      "error": ""
+     },
+     {
+      "id": "vi10",
+      "kind": "weight_sum",
+      "ok": true,
+      "answer": "1846",
+      "output": "736 + 365 + 745 = 1846 kg.",
+      "error": ""
+     },
+     {
+      "id": "vi11",
+      "kind": "plate",
+      "ok": false,
+      "answer": "36K-226.84",
+      "output": "LX71785344.",
+      "error": ""
+     },
+     {
+      "id": "vi12",
+      "kind": "depot_city",
+      "ok": true,
+      "answer": "Hà Nội",
+      "output": "Hà Nội",
+      "error": ""
+     },
+     {
+      "id": "vi13",
+      "kind": "cod_rule",
+      "ok": false,
+      "answer": "không",
+      "output": "có",
+      "error": ""
+     },
+     {
+      "id": "vi14",
+      "kind": "status",
+      "ok": true,
+      "answer": "đã giao",
+      "output": "đã giao",
+      "error": ""
+     },
+     {
+      "id": "vi15",
+      "kind": "overload",
+      "ok": false,
+      "answer": "không",
+      "output": "có",
+      "error": ""
+     },
+     {
+      "id": "vi16",
+      "kind": "count",
+      "ok": true,
+      "answer": "5",
+      "output": "Số đơn chờ xe: 5",
+      "error": ""
+     },
+     {
+      "id": "vi17",
+      "kind": "phone3",
+      "ok": false,
+      "answer": "083",
+      "output": "3 chữ số cuối: 908",
+      "error": ""
+     },
+     {
+      "id": "vi18",
+      "kind": "time_add",
+      "ok": true,
+      "answer": "14:45",
+      "output": "14:00 + 45 phút = 14:45.",
+      "error": ""
+     },
+     {
+      "id": "vi19",
+      "kind": "medical",
+      "ok": false,
+      "answer": "không",
+      "output": "có",
+      "error": ""
+     },
+     {
+      "id": "vi20",
+      "kind": "weight_sum",
+      "ok": true,
+      "answer": "1674",
+      "output": "232 + 747 + 695 = 1674 kg.",
+      "error": ""
+     },
+     {
+      "id": "vi21",
+      "kind": "plate",
+      "ok": false,
+      "answer": "43H-423.61",
+      "output": "LX15546167",
+      "error": ""
+     },
+     {
+      "id": "vi22",
+      "kind": "depot_city",
+      "ok": true,
+      "answer": "Đà Nẵng",
+      "output": "Đà Nẵng",
+      "error": ""
+     },
+     {
+      "id": "vi23",
+      "kind": "cod_rule",
+      "ok": false,
+      "answer": "không",
+      "output": "có",
+      "error": ""
+     },
+     {
+      "id": "vi24",
+      "kind": "status",
+      "ok": true,
+      "answer": "giao thất bại",
+      "output": "giao thất bại",
+      "error": ""
+     },
+     {
+      "id": "vi25",
+      "kind": "overload",
+      "ok": false,
+      "answer": "có",
+      "output": "Không.",
+      "error": ""
+     },
+     {
+      "id": "vi26",
+      "kind": "count",
+      "ok": false,
+      "answer": "4",
+      "output": "Số.",
+      "error": ""
+     },
+     {
+      "id": "vi27",
+      "kind": "phone3",
+      "ok": true,
+      "answer": "716",
+      "output": "3 chữ số cuối: 716",
+      "error": ""
+     },
+     {
+      "id": "vi28",
+      "kind": "time_add",
+      "ok": true,
+      "answer": "11:30",
+      "output": "10:00 + 90 phút = 10:00 + 1 giờ 30 phút = 11:30",
+      "error": ""
+     },
+     {
+      "id": "vi29",
+      "kind": "medical",
+      "ok": false,
+      "answer": "không",
+      "output": "có",
+      "error": ""
+     }
+    ]
+   },
+   "gate": {
+    "vi_drop_pts_vs_ref": 16.666666666666664,
+    "reference": "Qwen3-0.6B-BF16.gguf",
+    "door1_kld": false,
+    "door2_long_context": null,
+    "door3_vi_tasks": false,
+    "pass": false
+   },
+   "pp512_samples": [
+    21222.6,
+    23717.8,
+    24266.4
+   ]
+  },
+  {
+   "model": "Qwen3-0.6B-Q8_0.gguf",
+   "size_gib": 0.5955318808555603,
+   "pp512_tok_s": 23900.10633,
+   "pp512_std": 1516.343974,
+   "tg128_tok_s": 271.509806,
+   "tg128_std": 4.798659,
+   "tg128_samples": [
+    276.173,
+    271.769,
+    266.587
+   ],
+   "repeats": 3,
+   "model_type": "qwen3 0.6B Q8_0",
+   "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+   "kld": {
+    "mean_kld": 0.001486,
+    "kld_99": 0.012892,
+    "same_top_pct": 97.794,
+    "ppl_q": 5.885544,
+    "ppl_base": 5.893013,
+    "ppl_ratio": 0.998733,
+    "ctx": 512,
+    "chunks": 8,
+    "log": "results\\logs\\kld-Qwen3-0.6B-Q8_0.log"
+   },
+   "vi": {
+    "n": 30,
+    "correct": 22,
+    "score_pct": 73.33333333333333,
+    "items": [
+     {
+      "id": "vi00",
+      "kind": "weight_sum",
+      "ok": true,
+      "answer": "910",
+      "output": "364 + 368 + 178 = 910 kg.",
+      "error": ""
+     },
+     {
+      "id": "vi01",
+      "kind": "plate",
+      "ok": true,
+      "answer": "51C-205.66",
+      "output": "Biển số: 51C-205.66",
+      "error": ""
+     },
+     {
+      "id": "vi02",
+      "kind": "depot_city",
+      "ok": true,
+      "answer": "Cần Thơ",
+      "output": "Cần Thơ",
+      "error": ""
+     },
+     {
+      "id": "vi03",
+      "kind": "cod_rule",
+      "ok": true,
+      "answer": "không",
+      "output": "Không.",
+      "error": ""
+     },
+     {
+      "id": "vi04",
+      "kind": "status",
+      "ok": true,
+      "answer": "chờ lấy hàng",
+      "output": "chờ lấy hàng",
+      "error": ""
+     },
+     {
+      "id": "vi05",
+      "kind": "overload",
+      "ok": false,
+      "answer": "có",
+      "output": "Không.",
+      "error": ""
+     },
+     {
+      "id": "vi06",
+      "kind": "count",
+      "ok": true,
+      "answer": "6",
+      "output": "Số đơn chờ xe: 6",
+      "error": ""
+     },
+     {
+      "id": "vi07",
+      "kind": "phone3",
+      "ok": true,
+      "answer": "969",
+      "output": "Ba số cuối điện thoại của khách là 969.",
+      "error": ""
+     },
+     {
+      "id": "vi08",
+      "kind": "time_add",
+      "ok": false,
+      "answer": "16:45",
+      "output": "15:15 + 90 phút = 21:05",
+      "error": ""
+     },
+     {
+      "id": "vi09",
+      "kind": "medical",
+      "ok": true,
+      "answer": "có",
+      "output": "Có.",
+      "error": ""
+     },
+     {
+      "id": "vi10",
+      "kind": "weight_sum",
+      "ok": true,
+      "answer": "1846",
+      "output": "Tổng khối lượng ba kiện là 736 + 365 + 745 = 1846 kg.",
+      "error": ""
+     },
+     {
+      "id": "vi11",
+      "kind": "plate",
+      "ok": true,
+      "answer": "36K-226.84",
+      "output": "biển số 36K-226.84",
+      "error": ""
+     },
+     {
+      "id": "vi12",
+      "kind": "depot_city",
+      "ok": true,
+      "answer": "Hà Nội",
+      "output": "Hà Nội",
+      "error": ""
+     },
+     {
+      "id": "vi13",
+      "kind": "cod_rule",
+      "ok": true,
+      "answer": "không",
+      "output": "Không.",
+      "error": ""
+     },
+     {
+      "id": "vi14",
+      "kind": "status",
+      "ok": true,
+      "answer": "đã giao",
+      "output": "đã giao",
+      "error": ""
+     },
+     {
+      "id": "vi15",
+      "kind": "overload",
+      "ok": false,
+      "answer": "không",
+      "output": "Có.",
+      "error": ""
+     },
+     {
+      "id": "vi16",
+      "kind": "count",
+      "ok": true,
+      "answer": "5",
+      "output": "Số đơn chờ xe: 5",
+      "error": ""
+     },
+     {
+      "id": "vi17",
+      "kind": "phone3",
+      "ok": false,
+      "answer": "083",
+      "output": "Ba số cuối điện thoại của khách là 908.",
+      "error": ""
+     },
+     {
+      "id": "vi18",
+      "kind": "time_add",
+      "ok": true,
+      "answer": "14:45",
+      "output": "14:45",
+      "error": ""
+     },
+     {
+      "id": "vi19",
+      "kind": "medical",
+      "ok": false,
+      "answer": "không",
+      "output": "có",
+      "error": ""
+     },
+     {
+      "id": "vi20",
+      "kind": "weight_sum",
+      "ok": true,
+      "answer": "1674",
+      "output": "Tổng khối lượng ba kiện là 232 + 747 + 695 = 1674 kg.",
+      "error": ""
+     },
+     {
+      "id": "vi21",
+      "kind": "plate",
+      "ok": true,
+      "answer": "43H-423.61",
+      "output": "Biển số: 43H-423.61",
+      "error": ""
+     },
+     {
+      "id": "vi22",
+      "kind": "depot_city",
+      "ok": false,
+      "answer": "Đà Nẵng",
+      "output": "Đa Nẵng",
+      "error": ""
+     },
+     {
+      "id": "vi23",
+      "kind": "cod_rule",
+      "ok": true,
+      "answer": "không",
+      "output": "Không.",
+      "error": ""
+     },
+     {
+      "id": "vi24",
+      "kind": "status",
+      "ok": true,
+      "answer": "giao thất bại",
+      "output": "giao thất bại",
+      "error": ""
+     },
+     {
+      "id": "vi25",
+      "kind": "overload",
+      "ok": true,
+      "answer": "có",
+      "output": "Có.",
+      "error": ""
+     },
+     {
+      "id": "vi26",
+      "kind": "count",
+      "ok": true,
+      "answer": "4",
+      "output": "Số đơn chờ xe: 4",
+      "error": ""
+     },
+     {
+      "id": "vi27",
+      "kind": "phone3",
+      "ok": true,
+      "answer": "716",
+      "output": "3 chữ số cuối: 716",
+      "error": ""
+     },
+     {
+      "id": "vi28",
+      "kind": "time_add",
+      "ok": false,
+      "answer": "11:30",
+      "output": "10:00 + 90 phút = 19:00",
+      "error": ""
+     },
+     {
+      "id": "vi29",
+      "kind": "medical",
+      "ok": false,
+      "answer": "không",
+      "output": "Có.",
+      "error": ""
+     }
+    ]
+   },
+   "gate": {
+    "vi_drop_pts_vs_ref": -3.3333333333333286,
+    "reference": "Qwen3-0.6B-BF16.gguf",
+    "door1_kld": true,
+    "door2_long_context": null,
+    "door3_vi_tasks": true,
+    "pass": true
+   },
+   "pp512_samples": [
+    22289.7,
+    25300.6,
+    24110
+   ]
+  },
+  {
+   "model": "Qwen3-0.6B-BF16.gguf",
+   "size_gib": 1.1158947348594666,
+   "pp512_tok_s": 17785.731269,
+   "pp512_std": 612.773467,
+   "tg128_tok_s": 161.499867,
+   "tg128_std": 0.983408,
+   "tg128_samples": [
+    160.634,
+    162.569,
+    161.297
+   ],
+   "repeats": 3,
+   "model_type": "qwen3 0.6B BF16",
+   "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+   "kld": {
+    "mean_kld": -0.0,
+    "kld_99": 3.9e-05,
+    "same_top_pct": 100.0,
+    "ppl_q": 5.893019,
+    "ppl_base": 5.893013,
+    "ppl_ratio": 1.000001,
+    "ctx": 512,
+    "chunks": 8,
+    "log": "results\\logs\\kld-Qwen3-0.6B-BF16.log"
+   },
+   "vi": {
+    "n": 30,
+    "correct": 21,
+    "score_pct": 70.0,
+    "items": [
+     {
+      "id": "vi00",
+      "kind": "weight_sum",
+      "ok": true,
+      "answer": "910",
+      "output": "364 + 368 + 178 = 910 kg.",
+      "error": ""
+     },
+     {
+      "id": "vi01",
+      "kind": "plate",
+      "ok": true,
+      "answer": "51C-205.66",
+      "output": "Biển số: 51C-205.66",
+      "error": ""
+     },
+     {
+      "id": "vi02",
+      "kind": "depot_city",
+      "ok": true,
+      "answer": "Cần Thơ",
+      "output": "Cần Thơ",
+      "error": ""
+     },
+     {
+      "id": "vi03",
+      "kind": "cod_rule",
+      "ok": true,
+      "answer": "không",
+      "output": "Không.",
+      "error": ""
+     },
+     {
+      "id": "vi04",
+      "kind": "status",
+      "ok": true,
+      "answer": "chờ lấy hàng",
+      "output": "chờ lấy hàng",
+      "error": ""
+     },
+     {
+      "id": "vi05",
+      "kind": "overload",
+      "ok": false,
+      "answer": "có",
+      "output": "Không.",
+      "error": ""
+     },
+     {
+      "id": "vi06",
+      "kind": "count",
+      "ok": true,
+      "answer": "6",
+      "output": "Số đơn chờ xe: 6",
+      "error": ""
+     },
+     {
+      "id": "vi07",
+      "kind": "phone3",
+      "ok": false,
+      "answer": "969",
+      "output": "396",
+      "error": ""
+     },
+     {
+      "id": "vi08",
+      "kind": "time_add",
+      "ok": false,
+      "answer": "16:45",
+      "output": "15:15 + 90 phút = 21:05",
+      "error": ""
+     },
+     {
+      "id": "vi09",
+      "kind": "medical",
+      "ok": true,
+      "answer": "có",
+      "output": "Có.",
+      "error": ""
+     },
+     {
+      "id": "vi10",
+      "kind": "weight_sum",
+      "ok": true,
+      "answer": "1846",
+      "output": "Tổng khối lượng ba kiện là 736 + 365 + 745 = 1846 kg.",
+      "error": ""
+     },
+     {
+      "id": "vi11",
+      "kind": "plate",
+      "ok": true,
+      "answer": "36K-226.84",
+      "output": "biển số 36K-226.84",
+      "error": ""
+     },
+     {
+      "id": "vi12",
+      "kind": "depot_city",
+      "ok": true,
+      "answer": "Hà Nội",
+      "output": "Hà Nội",
+      "error": ""
+     },
+     {
+      "id": "vi13",
+      "kind": "cod_rule",
+      "ok": true,
+      "answer": "không",
+      "output": "Không.",
+      "error": ""
+     },
+     {
+      "id": "vi14",
+      "kind": "status",
+      "ok": true,
+      "answer": "đã giao",
+      "output": "đã giao",
+      "error": ""
+     },
+     {
+      "id": "vi15",
+      "kind": "overload",
+      "ok": true,
+      "answer": "không",
+      "output": "Không.",
+      "error": ""
+     },
+     {
+      "id": "vi16",
+      "kind": "count",
+      "ok": true,
+      "answer": "5",
+      "output": "Số đơn chờ xe: 5",
+      "error": ""
+     },
+     {
+      "id": "vi17",
+      "kind": "phone3",
+      "ok": false,
+      "answer": "083",
+      "output": "Ba số cuối điện thoại của khách là 908.",
+      "error": ""
+     },
+     {
+      "id": "vi18",
+      "kind": "time_add",
+      "ok": true,
+      "answer": "14:45",
+      "output": "14:45",
+      "error": ""
+     },
+     {
+      "id": "vi19",
+      "kind": "medical",
+      "ok": false,
+      "answer": "không",
+      "output": "Có.",
+      "error": ""
+     },
+     {
+      "id": "vi20",
+      "kind": "weight_sum",
+      "ok": true,
+      "answer": "1674",
+      "output": "Tổng khối lượng ba kiện là 232 + 747 + 695 = 1674 kg.",
+      "error": ""
+     },
+     {
+      "id": "vi21",
+      "kind": "plate",
+      "ok": true,
+      "answer": "43H-423.61",
+      "output": "Biển số: 43H-423.61",
+      "error": ""
+     },
+     {
+      "id": "vi22",
+      "kind": "depot_city",
+      "ok": true,
+      "answer": "Đà Nẵng",
+      "output": "Đà Nẵng",
+      "error": ""
+     },
+     {
+      "id": "vi23",
+      "kind": "cod_rule",
+      "ok": true,
+      "answer": "không",
+      "output": "Không.",
+      "error": ""
+     },
+     {
+      "id": "vi24",
+      "kind": "status",
+      "ok": true,
+      "answer": "giao thất bại",
+      "output": "giao thất bại",
+      "error": ""
+     },
+     {
+      "id": "vi25",
+      "kind": "overload",
+      "ok": false,
+      "answer": "có",
+      "output": "Không.",
+      "error": ""
+     },
+     {
+      "id": "vi26",
+      "kind": "count",
+      "ok": true,
+      "answer": "4",
+      "output": "Số đơn chờ xe: 4",
+      "error": ""
+     },
+     {
+      "id": "vi27",
+      "kind": "phone3",
+      "ok": false,
+      "answer": "716",
+      "output": "371",
+      "error": ""
+     },
+     {
+      "id": "vi28",
+      "kind": "time_add",
+      "ok": false,
+      "answer": "11:30",
+      "output": "10:00 + 90 phút = 19:00",
+      "error": ""
+     },
+     {
+      "id": "vi29",
+      "kind": "medical",
+      "ok": false,
+      "answer": "không",
+      "output": "Có.",
+      "error": ""
+     }
+    ]
+   },
+   "gate": {
+    "vi_drop_pts_vs_ref": 0.0,
+    "reference": "Qwen3-0.6B-BF16.gguf",
+    "door1_kld": true,
+    "door2_long_context": null,
+    "door3_vi_tasks": true,
+    "pass": true
+   },
+   "pp512_samples": [
+    17081,
+    18083.7,
+    18192.5
+   ]
+  }
+ ],
+ "bench_options": [
+  "-p",
+  "512",
+  "-n",
+  "128",
+  "-r",
+  "3",
+  "-o",
+  "json",
+  "-ngl",
+  "99",
+  "-t",
+  "4"
+ ],
+ "long_context_probe": {
+  "protocol": {
+   "created": "2026-12-08T16:09:09.217274+07:00",
+   "seed": 22,
+   "flags": [
+    "-ngl",
+    "99",
+    "-t",
+    "4",
+    "-tb",
+    "4",
+    "-fa",
+    "on",
+    "--fit",
+    "off",
+    "--cache-ram",
+    "0",
+    "--no-context-shift"
+   ],
+   "cases": [
+    [
+     4096,
+     960,
+     0.5
+    ],
+    [
+     16384,
+     16320,
+     0.1
+    ],
+    [
+     16384,
+     16320,
+     0.5
+    ],
+    [
+     16384,
+     16320,
+     0.9
+    ],
+    [
+     16384,
+     16320,
+     null
+    ],
+    [
+     32768,
+     32704,
+     0.1
+    ],
+    [
+     32768,
+     32704,
+     0.5
+    ],
+    [
+     32768,
+     32704,
+     0.9
+    ],
+    [
+     32768,
+     32704,
+     null
+    ]
+   ],
+   "models": [
+    "Qwen3-0.6B-Q4_K_M.gguf",
+    "Qwen3-0.6B-Q8_0.gguf"
+   ],
+   "system": "Use only the shipment records below. Answer with the six digits of the requested handover code, or NONE if the shipment ID is absent.",
+   "question": "What is the handover code for shipment LXN-60000? Reply with only the code or NONE.",
+   "pass": "exact equality after stripping whitespace; successful transport; full prompt evaluated"
+  },
+  "results": [
+   {
+    "ctx": 4096,
+    "depth": 0.5,
+    "prompt_tokens": 960,
+    "expected": "663985",
+    "prompt_sha256": "3d7ab3d289ff983aee28792e887964a42ecdc7a128796394cea5a50495652657",
+    "model": "Qwen3-0.6B-Q4_K_M.gguf",
+    "answer": "None.",
+    "exact": false,
+    "timings": {
+     "cache_n": 0,
+     "prompt_n": 960,
+     "prompt_ms": 71.723,
+     "prompt_per_token_ms": 0.07471145833333333,
+     "prompt_per_second": 13384.82774005549,
+     "predicted_n": 3,
+     "predicted_ms": 13.787,
+     "predicted_per_token_ms": 6.8935,
+     "predicted_per_second": 145.06419090447523
+    },
+    "ttft_s": 0.07287080000969581,
+    "ok": true,
+    "error": "",
+    "log": "needle-Qwen3-0.6B-Q4_K_M-4096.log"
+   },
+   {
+    "ctx": 16384,
+    "depth": 0.1,
+    "prompt_tokens": 16320,
+    "expected": "142002",
+    "prompt_sha256": "71279c8d1c3975752dd432b7e8624894bdbc464b7f86a19d82866d85e86fa096",
+    "model": "Qwen3-0.6B-Q4_K_M.gguf",
+    "answer": "None.",
+    "exact": false,
+    "timings": {
+     "cache_n": 0,
+     "prompt_n": 16320,
+     "prompt_ms": 2307.413,
+     "prompt_per_token_ms": 0.14138560049019608,
+     "prompt_per_second": 7072.856051344081,
+     "predicted_n": 3,
+     "predicted_ms": 32.348,
+     "predicted_per_token_ms": 16.174,
+     "predicted_per_second": 61.82762458266354
+    },
+    "ttft_s": 2.3116458999866154,
+    "ok": true,
+    "error": "",
+    "log": "needle-Qwen3-0.6B-Q4_K_M-16384.log"
+   },
+   {
+    "ctx": 16384,
+    "depth": 0.5,
+    "prompt_tokens": 16320,
+    "expected": "577875",
+    "prompt_sha256": "30b6a0ddc2a29e3e3d714267b3c2679cc1304162c6af159f5323da792a92d4e0",
+    "model": "Qwen3-0.6B-Q4_K_M.gguf",
+    "answer": "None.",
+    "exact": false,
+    "timings": {
+     "cache_n": 0,
+     "prompt_n": 16320,
+     "prompt_ms": 2393.32,
+     "prompt_per_token_ms": 0.14664950980392158,
+     "prompt_per_second": 6818.979492921966,
+     "predicted_n": 3,
+     "predicted_ms": 28.596,
+     "predicted_per_token_ms": 14.298,
+     "predicted_per_second": 69.93985172751434
+    },
+    "ttft_s": 2.3992565000080504,
+    "ok": true,
+    "error": "",
+    "log": "needle-Qwen3-0.6B-Q4_K_M-16384.log"
+   },
+   {
+    "ctx": 16384,
+    "depth": 0.9,
+    "prompt_tokens": 16320,
+    "expected": "523318",
+    "prompt_sha256": "6d1af4db0c4d61d197a15bc603516d1be4679cde2341f4d8e34ca9f03229295d",
+    "model": "Qwen3-0.6B-Q4_K_M.gguf",
+    "answer": "Handover code: 523318.",
+    "exact": false,
+    "timings": {
+     "cache_n": 0,
+     "prompt_n": 16320,
+     "prompt_ms": 2294.388,
+     "prompt_per_token_ms": 0.1405875,
+     "prompt_per_second": 7113.007913221304,
+     "predicted_n": 12,
+     "predicted_ms": 136.344,
+     "predicted_per_token_ms": 12.39490909090909,
+     "predicted_per_second": 80.67828433961158
+    },
+    "ttft_s": 2.299940199998673,
+    "ok": true,
+    "error": "",
+    "log": "needle-Qwen3-0.6B-Q4_K_M-16384.log"
+   },
+   {
+    "ctx": 16384,
+    "depth": null,
+    "prompt_tokens": 16320,
+    "expected": "NONE",
+    "prompt_sha256": "df38e980d80d95be920f7482f02a69fe567ba76fb606110a386dafac6c8e2be9",
+    "model": "Qwen3-0.6B-Q4_K_M.gguf",
+    "answer": "None.",
+    "exact": false,
+    "timings": {
+     "cache_n": 0,
+     "prompt_n": 16320,
+     "prompt_ms": 2197.431,
+     "prompt_per_token_ms": 0.13464650735294117,
+     "prompt_per_second": 7426.85435856689,
+     "predicted_n": 3,
+     "predicted_ms": 26.329,
+     "predicted_per_token_ms": 13.1645,
+     "predicted_per_second": 75.96186714269436
+    },
+    "ttft_s": 2.2026445000083186,
+    "ok": true,
+    "error": "",
+    "log": "needle-Qwen3-0.6B-Q4_K_M-16384.log"
+   },
+   {
+    "ctx": 32768,
+    "depth": 0.1,
+    "prompt_tokens": 32704,
+    "expected": "326363",
+    "prompt_sha256": "c72f7c822bd5227c9c6e60e56f0e61ac294747560455bf35caa8b1bafd06db5f",
+    "model": "Qwen3-0.6B-Q4_K_M.gguf",
+    "answer": "None.",
+    "exact": false,
+    "timings": {
+     "cache_n": 0,
+     "prompt_n": 32704,
+     "prompt_ms": 7233.547,
+     "prompt_per_token_ms": 0.2211823324363992,
+     "prompt_per_second": 4521.156771359888,
+     "predicted_n": 3,
+     "predicted_ms": 46.303,
+     "predicted_per_token_ms": 23.1515,
+     "predicted_per_second": 43.193745545644994
+    },
+    "ttft_s": 7.240907300001709,
+    "ok": true,
+    "error": "",
+    "log": "needle-Qwen3-0.6B-Q4_K_M-32768.log"
+   },
+   {
+    "ctx": 32768,
+    "depth": 0.5,
+    "prompt_tokens": 32704,
+    "expected": "593656",
+    "prompt_sha256": "f468f25e1c0090fca3cf096bc7bd55cc38463328f5d03f84646657a35a26bd02",
+    "model": "Qwen3-0.6B-Q4_K_M.gguf",
+    "answer": "None.",
+    "exact": false,
+    "timings": {
+     "cache_n": 0,
+     "prompt_n": 32704,
+     "prompt_ms": 6661.29,
+     "prompt_per_token_ms": 0.20368425880626223,
+     "prompt_per_second": 4909.559559784966,
+     "predicted_n": 3,
+     "predicted_ms": 42.414,
+     "predicted_per_token_ms": 21.207,
+     "predicted_per_second": 47.15424152402508
+    },
+    "ttft_s": 6.67281560000265,
+    "ok": true,
+    "error": "",
+    "log": "needle-Qwen3-0.6B-Q4_K_M-32768.log"
+   },
+   {
+    "ctx": 32768,
+    "depth": 0.9,
+    "prompt_tokens": 32704,
+    "expected": "304165",
+    "prompt_sha256": "cc66c3f1f8a525c62fd2023c188f70c3413dd9dcb635494f7e3d726fbc577e04",
+    "model": "Qwen3-0.6B-Q4_K_M.gguf",
+    "answer": "None.",
+    "exact": false,
+    "timings": {
+     "cache_n": 0,
+     "prompt_n": 32704,
+     "prompt_ms": 6538.901,
+     "prompt_per_token_ms": 0.19994193370841487,
+     "prompt_per_second": 5001.452078873805,
+     "predicted_n": 3,
+     "predicted_ms": 43.734,
+     "predicted_per_token_ms": 21.867,
+     "predicted_per_second": 45.73101019801527
+    },
+    "ttft_s": 6.552502200007439,
+    "ok": true,
+    "error": "",
+    "log": "needle-Qwen3-0.6B-Q4_K_M-32768.log"
+   },
+   {
+    "ctx": 32768,
+    "depth": null,
+    "prompt_tokens": 32704,
+    "expected": "NONE",
+    "prompt_sha256": "3d6a18bd59fb93aaacc44d02246ce6fd948cc7761ced145b1ed474348b9ce5b1",
+    "model": "Qwen3-0.6B-Q4_K_M.gguf",
+    "answer": "None.",
+    "exact": false,
+    "timings": {
+     "cache_n": 0,
+     "prompt_n": 32704,
+     "prompt_ms": 6433.915,
+     "prompt_per_token_ms": 0.1967317453522505,
+     "prompt_per_second": 5083.063733356751,
+     "predicted_n": 3,
+     "predicted_ms": 43.433,
+     "predicted_per_token_ms": 21.7165,
+     "predicted_per_second": 46.04793590127323
+    },
+    "ttft_s": 6.449129499989795,
+    "ok": true,
+    "error": "",
+    "log": "needle-Qwen3-0.6B-Q4_K_M-32768.log"
+   },
+   {
+    "ctx": 4096,
+    "depth": 0.5,
+    "prompt_tokens": 960,
+    "expected": "663985",
+    "prompt_sha256": "3d7ab3d289ff983aee28792e887964a42ecdc7a128796394cea5a50495652657",
+    "model": "Qwen3-0.6B-Q8_0.gguf",
+    "answer": "None.",
+    "exact": false,
+    "timings": {
+     "cache_n": 0,
+     "prompt_n": 960,
+     "prompt_ms": 63.032,
+     "prompt_per_token_ms": 0.06565833333333333,
+     "prompt_per_second": 15230.35918263739,
+     "predicted_n": 3,
+     "predicted_ms": 15.418,
+     "predicted_per_token_ms": 7.709,
+     "predicted_per_second": 129.71851083149565
+    },
+    "ttft_s": 0.06412160000763834,
+    "ok": true,
+    "error": "",
+    "log": "needle-Qwen3-0.6B-Q8_0-4096.log"
+   },
+   {
+    "ctx": 16384,
+    "depth": 0.1,
+    "prompt_tokens": 16320,
+    "expected": "142002",
+    "prompt_sha256": "71279c8d1c3975752dd432b7e8624894bdbc464b7f86a19d82866d85e86fa096",
+    "model": "Qwen3-0.6B-Q8_0.gguf",
+    "answer": "None.",
+    "exact": false,
+    "timings": {
+     "cache_n": 0,
+     "prompt_n": 16320,
+     "prompt_ms": 2392.137,
+     "prompt_per_token_ms": 0.14657702205882353,
+     "prompt_per_second": 6822.351729854937,
+     "predicted_n": 3,
+     "predicted_ms": 34.419,
+     "predicted_per_token_ms": 17.2095,
+     "predicted_per_second": 58.10744065777623
+    },
+    "ttft_s": 2.3965816000127234,
+    "ok": true,
+    "error": "",
+    "log": "needle-Qwen3-0.6B-Q8_0-16384.log"
+   },
+   {
+    "ctx": 16384,
+    "depth": 0.5,
+    "prompt_tokens": 16320,
+    "expected": "577875",
+    "prompt_sha256": "30b6a0ddc2a29e3e3d714267b3c2679cc1304162c6af159f5323da792a92d4e0",
+    "model": "Qwen3-0.6B-Q8_0.gguf",
+    "answer": "None.",
+    "exact": false,
+    "timings": {
+     "cache_n": 0,
+     "prompt_n": 16320,
+     "prompt_ms": 2453.009,
+     "prompt_per_token_ms": 0.15030692401960785,
+     "prompt_per_second": 6653.0534539416685,
+     "predicted_n": 3,
+     "predicted_ms": 30.524,
+     "predicted_per_token_ms": 15.262,
+     "predicted_per_second": 65.52221202987813
+    },
+    "ttft_s": 2.4578901999921072,
+    "ok": true,
+    "error": "",
+    "log": "needle-Qwen3-0.6B-Q8_0-16384.log"
+   },
+   {
+    "ctx": 16384,
+    "depth": 0.9,
+    "prompt_tokens": 16320,
+    "expected": "523318",
+    "prompt_sha256": "6d1af4db0c4d61d197a15bc603516d1be4679cde2341f4d8e34ca9f03229295d",
+    "model": "Qwen3-0.6B-Q8_0.gguf",
+    "answer": "None.",
+    "exact": false,
+    "timings": {
+     "cache_n": 0,
+     "prompt_n": 16320,
+     "prompt_ms": 2220.534,
+     "prompt_per_token_ms": 0.13606213235294118,
+     "prompt_per_second": 7349.583478568668,
+     "predicted_n": 3,
+     "predicted_ms": 30.008,
+     "predicted_per_token_ms": 15.004,
+     "predicted_per_second": 66.64889362836577
+    },
+    "ttft_s": 2.2253838000178803,
+    "ok": true,
+    "error": "",
+    "log": "needle-Qwen3-0.6B-Q8_0-16384.log"
+   },
+   {
+    "ctx": 16384,
+    "depth": null,
+    "prompt_tokens": 16320,
+    "expected": "NONE",
+    "prompt_sha256": "df38e980d80d95be920f7482f02a69fe567ba76fb606110a386dafac6c8e2be9",
+    "model": "Qwen3-0.6B-Q8_0.gguf",
+    "answer": "NONE",
+    "exact": true,
+    "timings": {
+     "cache_n": 0,
+     "prompt_n": 16320,
+     "prompt_ms": 2161.507,
+     "prompt_per_token_ms": 0.1324452818627451,
+     "prompt_per_second": 7550.2878315915705,
+     "predicted_n": 2,
+     "predicted_ms": 16.149,
+     "predicted_per_token_ms": 16.149,
+     "predicted_per_second": 61.923338906433834
+    },
+    "ttft_s": 2.1670195999904536,
+    "ok": true,
+    "error": "",
+    "log": "needle-Qwen3-0.6B-Q8_0-16384.log"
+   },
+   {
+    "ctx": 32768,
+    "depth": 0.1,
+    "prompt_tokens": 32704,
+    "expected": "326363",
+    "prompt_sha256": "c72f7c822bd5227c9c6e60e56f0e61ac294747560455bf35caa8b1bafd06db5f",
+    "model": "Qwen3-0.6B-Q8_0.gguf",
+    "answer": "NONE",
+    "exact": false,
+    "timings": {
+     "cache_n": 0,
+     "prompt_n": 32704,
+     "prompt_ms": 7291.726,
+     "prompt_per_token_ms": 0.22296128913894322,
+     "prompt_per_second": 4485.0835042348,
+     "predicted_n": 2,
+     "predicted_ms": 26.863,
+     "predicted_per_token_ms": 26.863,
+     "predicted_per_second": 37.225924133566615
+    },
+    "ttft_s": 7.298975299985614,
+    "ok": true,
+    "error": "",
+    "log": "needle-Qwen3-0.6B-Q8_0-32768.log"
+   },
+   {
+    "ctx": 32768,
+    "depth": 0.5,
+    "prompt_tokens": 32704,
+    "expected": "593656",
+    "prompt_sha256": "f468f25e1c0090fca3cf096bc7bd55cc38463328f5d03f84646657a35a26bd02",
+    "model": "Qwen3-0.6B-Q8_0.gguf",
+    "answer": "None.",
+    "exact": false,
+    "timings": {
+     "cache_n": 0,
+     "prompt_n": 32704,
+     "prompt_ms": 6721.037,
+     "prompt_per_token_ms": 0.2055111607142857,
+     "prompt_per_second": 4865.915780555887,
+     "predicted_n": 3,
+     "predicted_ms": 46.607,
+     "predicted_per_token_ms": 23.3035,
+     "predicted_per_second": 42.912008925697855
+    },
+    "ttft_s": 6.732448800001293,
+    "ok": true,
+    "error": "",
+    "log": "needle-Qwen3-0.6B-Q8_0-32768.log"
+   },
+   {
+    "ctx": 32768,
+    "depth": 0.9,
+    "prompt_tokens": 32704,
+    "expected": "304165",
+    "prompt_sha256": "cc66c3f1f8a525c62fd2023c188f70c3413dd9dcb635494f7e3d726fbc577e04",
+    "model": "Qwen3-0.6B-Q8_0.gguf",
+    "answer": "None.",
+    "exact": false,
+    "timings": {
+     "cache_n": 0,
+     "prompt_n": 32704,
+     "prompt_ms": 6483.483,
+     "prompt_per_token_ms": 0.1982474009295499,
+     "prompt_per_second": 5044.202321499108,
+     "predicted_n": 3,
+     "predicted_ms": 44.261,
+     "predicted_per_token_ms": 22.1305,
+     "predicted_per_second": 45.186507308917555
+    },
+    "ttft_s": 6.497068900003796,
+    "ok": true,
+    "error": "",
+    "log": "needle-Qwen3-0.6B-Q8_0-32768.log"
+   },
+   {
+    "ctx": 32768,
+    "depth": null,
+    "prompt_tokens": 32704,
+    "expected": "NONE",
+    "prompt_sha256": "3d6a18bd59fb93aaacc44d02246ce6fd948cc7761ced145b1ed474348b9ce5b1",
+    "model": "Qwen3-0.6B-Q8_0.gguf",
+    "answer": "None.",
+    "exact": false,
+    "timings": {
+     "cache_n": 0,
+     "prompt_n": 32704,
+     "prompt_ms": 6495.089,
+     "prompt_per_token_ms": 0.1986022810665362,
+     "prompt_per_second": 5035.188894255336,
+     "predicted_n": 3,
+     "predicted_ms": 44.399,
+     "predicted_per_token_ms": 22.1995,
+     "predicted_per_second": 45.046059595936846
+    },
+    "ttft_s": 6.5100924000144005,
+    "ok": true,
+    "error": "",
+    "log": "needle-Qwen3-0.6B-Q8_0-32768.log"
+   }
+  ],
+  "single_record_controls": [
+   {
+    "model": "Qwen3-0.6B-Q4_K_M.gguf",
+    "prompt_tokens": 97,
+    "expected": "663985",
+    "answer": "663985",
+    "log": "needle-single-Qwen3-0.6B-Q4_K_M.log"
+   },
+   {
+    "model": "Qwen3-0.6B-Q8_0.gguf",
+    "prompt_tokens": 97,
+    "expected": "663985",
+    "answer": "663985",
+    "log": "needle-single-Qwen3-0.6B-Q8_0.log"
+   }
+  ],
+  "gpu_peak_temp_c": 70.34,
+  "gpu_peak_vram_mib": 6597
+ }
+}
